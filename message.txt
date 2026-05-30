@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <link rel="preload" as="image" href="/media/qrcode.jpg"/>
+  <link rel="stylesheet" href="/assets/styles-DnI2CfEp.css" data-precedence="default"/>
+
+  <title>Impacto Digital Cianorte</title>
+
+  <!-- Metadados limpos, sem referencia ao Lovable -->
+  <meta name="author" content="Impacto Digital"/>
+  <meta name="description" content="Apresentacao Impacto Digital Cianorte — video, slides e contato."/>
+
+  <meta property="og:title" content="Impacto Digital Cianorte"/>
+  <meta property="og:description" content="Apresentacao Impacto Digital Cianorte — video, slides e contato."/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:image" content="/media/preview.jpg"/>
+
+  <meta name="twitter:card" content="summary"/>
+  <meta name="twitter:title" content="Impacto Digital Cianorte"/>
+  <meta name="twitter:description" content="Apresentacao Impacto Digital Cianorte — video, slides e contato."/>
+  <meta name="twitter:image" content="/media/preview.jpg"/>
+
+  <!-- Forcamento de HTTPS -->
+  <script>
+    if (location.protocol !== 'https:' && location.hostname !== 'localhost') {
+      location.replace('https:' + window.location.href.substring(window.location.protocol.length));
+    }
+  </script>
+
+  <link rel="modulepreload" href="/assets/index-B0baM_cu.js"/>
+  <link rel="modulepreload" href="/assets/index-BaxRMdRt.js"/>
+</head>
+<body>
+  <!--$-->
+  <main class="min-h-screen bg-background text-foreground">
+
+    <header class="mx-auto max-w-5xl px-6 pt-16 pb-10 text-center">
+      <p class="text-sm uppercase tracking-[0.3em] text-muted-foreground">Impacto Digital</p>
+      <h1 class="mt-4 text-4xl md:text-6xl font-bold tracking-tight">Cianorte</h1>
+      <p class="mt-4 text-base md:text-lg text-muted-foreground">Assista ao video, confira a apresentacao e siga nas redes.</p>
+    </header>
+
+    <section class="mx-auto max-w-5xl px-6 pb-16">
+      <div class="overflow-hidden rounded-2xl border bg-card shadow-sm">
+        <video controls="" playsInline="" class="h-auto w-full bg-black" src="/media/video.mp4"></video>
+      </div>
+    </section>
+
+    <section class="mx-auto max-w-5xl px-6 pb-20">
+      <h2 class="mb-6 text-2xl md:text-3xl font-semibold tracking-tight">Apresentacao</h2>
+      <div class="grid gap-6">
+        <figure class="overflow-hidden rounded-2xl border bg-card shadow-sm">
+          <img src="/media/slides/slide-1.jpg" alt="Slide 1" class="block h-auto w-full" loading="lazy"/>
+        </figure>
+        <figure class="overflow-hidden rounded-2xl border bg-card shadow-sm">
+          <img src="/media/slides/slide-2.jpg" alt="Slide 2" class="block h-auto w-full" loading="lazy"/>
+        </figure>
+        <figure class="overflow-hidden rounded-2xl border bg-card shadow-sm">
+          <img src="/media/slides/slide-3.jpg" alt="Slide 3" class="block h-auto w-full" loading="lazy"/>
+        </figure>
+        <figure class="overflow-hidden rounded-2xl border bg-card shadow-sm">
+          <img src="/media/slides/slide-4.jpg" alt="Slide 4" class="block h-auto w-full" loading="lazy"/>
+        </figure>
+        <figure class="overflow-hidden rounded-2xl border bg-card shadow-sm">
+          <img src="/media/slides/slide-5.jpg" alt="Slide 5" class="block h-auto w-full" loading="lazy"/>
+        </figure>
+      </div>
+    </section>
+
+    <section class="mx-auto max-w-5xl px-6 pb-24 text-center">
+      <h2 class="mb-6 text-2xl md:text-3xl font-semibold tracking-tight">Siga nas redes</h2>
+      <div class="mx-auto inline-block rounded-2xl border bg-card p-6 shadow-sm">
+        <img src="/media/qrcode.jpg" alt="QR Code @impactodigital303" class="mx-auto h-64 w-64 object-contain"/>
+        <p class="mt-4 text-lg font-medium">Acompanhe nossa jornada digital</p>
+        <p class="text-sm text-muted-foreground">@impactodigital303</p>
+      </div>
+    </section>
+
+  </main>
+  <!--/$-->
+
+  <script type="module" async="">import("/assets/index-B0baM_cu.js")</script>
+
+</body>
+</html>
